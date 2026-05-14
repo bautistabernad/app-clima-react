@@ -1,0 +1,62 @@
+.container{
+    max-width: 70%;
+    margin: auto;
+    padding: 20px;
+}
+
+h1{
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+
+form{
+    display: flex;
+    margin-bottom: 20px;
+}
+
+input[type="text"]{
+    flex: 1;
+    padding: 10px;
+    border: 1px solid black;
+    border-radius: 4px;
+}
+
+button{
+    padding: 10px 20px;
+    background-color: rgb(27, 149, 182);
+    color: white;
+    border: none;
+    border: 4px;
+    cursor: pointer;
+    transition: 1s all ease;
+}
+
+button:hover{
+    background-color: blue;
+}
+h2{
+    font-size: 25px;
+}
+
+p{
+    margin-bottom: 5px;
+    color: white;
+
+}
+
+img{
+    width: 100px;
+    height: auto;
+    margin-top: 10px;
+}
+@media (max-width:900px) {
+    .container{
+        max-width: 60%;
+    }
+    h1{
+        font-size: 30px;
+    }
+    h2{
+        font-size: 20px;
+    }
+}
